@@ -1,5 +1,3 @@
-# Format input data
-
 Properly formatting input data is THE most critical step to generate an RoCA report. In principal, the acceptable input data should be template-specific as each R Markdown template will import data from files specified in the YAML file and check the validity of input data during runtime. Therefore, the developers of each template should provide sufficient information about the input data. It is strongly recommended for developers to:
 
   - describe the requirements of input data at the beginning of the YAML file, such as
@@ -74,5 +72,5 @@ R objects can be saved in _.rdata_, _.rda_, or _.rds_ files. The ***ImportR {RoC
 
 ## Import data from remote files
 
-***
+
 _END OF DOCUMENT_
